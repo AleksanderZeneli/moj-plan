@@ -2,8 +2,8 @@
   "group": "WCY25KY2S1",
   "source": "https://kilerdevs.github.io/PlanWAT/WCY25KY2S1/plan.ics",
   "provider": "PlanWAT (nieoficjalne źródło)",
-  "source_generated_at": "2026-11-24",
-  "fetched_at": "2026-11-24T04:58:19.793815+00:00",
+  "source_generated_at": "2026-12-10",
+  "fetched_at": "2026-12-10T10:48:19.485160+00:00",
   "events": [
     {
       "id": "planwat:bf86dfbfc1d663965c2e",
@@ -3249,6 +3249,34 @@
       "start_time": "11:40",
       "end_time": "13:15",
       "location": "313 S",
+      "kind": "university",
+      "recurrence": "none",
+      "source": "planwat"
+    },
+    {
+      "id": "planwat:6ab5f58617ff4873b630",
+      "title": "Architektura i organizacja komputerów",
+      "subject": "Architektura i organizacja komputerów",
+      "type": "Egzamin",
+      "instructor": "",
+      "date": "2027-02-02",
+      "start_time": "09:50",
+      "end_time": "11:25",
+      "location": "316 S",
+      "kind": "university",
+      "recurrence": "none",
+      "source": "planwat"
+    },
+    {
+      "id": "planwat:98e9c538ff7294860c87",
+      "title": "Architektura i organizacja komputerów",
+      "subject": "Architektura i organizacja komputerów",
+      "type": "Egzamin poprawkowy",
+      "instructor": "",
+      "date": "2027-02-16",
+      "start_time": "09:50",
+      "end_time": "11:25",
+      "location": "316 S",
       "kind": "university",
       "recurrence": "none",
       "source": "planwat"
