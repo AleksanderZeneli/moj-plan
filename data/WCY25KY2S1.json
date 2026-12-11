@@ -2,8 +2,8 @@
   "group": "WCY25KY2S1",
   "source": "https://kilerdevs.github.io/PlanWAT/WCY25KY2S1/plan.ics",
   "provider": "PlanWAT (nieoficjalne źródło)",
-  "source_generated_at": "2026-12-10",
-  "fetched_at": "2026-12-10T10:48:19.485160+00:00",
+  "source_generated_at": "2026-12-11",
+  "fetched_at": "2026-12-11T06:09:12.781397+00:00",
   "events": [
     {
       "id": "planwat:bf86dfbfc1d663965c2e",
@@ -3268,6 +3268,20 @@
       "source": "planwat"
     },
     {
+      "id": "planwat:365335cbdddebc645c26",
+      "title": "Bazy danych",
+      "subject": "Bazy danych",
+      "type": "Egzamin",
+      "instructor": "",
+      "date": "2027-02-09",
+      "start_time": "11:40",
+      "end_time": "13:15",
+      "location": "316 S",
+      "kind": "university",
+      "recurrence": "none",
+      "source": "planwat"
+    },
+    {
       "id": "planwat:98e9c538ff7294860c87",
       "title": "Architektura i organizacja komputerów",
       "subject": "Architektura i organizacja komputerów",
@@ -3277,6 +3291,20 @@
       "start_time": "09:50",
       "end_time": "11:25",
       "location": "316 S",
+      "kind": "university",
+      "recurrence": "none",
+      "source": "planwat"
+    },
+    {
+      "id": "planwat:7090ca88ff851fb8a81c",
+      "title": "Bazy danych",
+      "subject": "Bazy danych",
+      "type": "Egzamin poprawkowy",
+      "instructor": "",
+      "date": "2027-02-17",
+      "start_time": "11:40",
+      "end_time": "13:15",
+      "location": "314 S",
       "kind": "university",
       "recurrence": "none",
       "source": "planwat"
